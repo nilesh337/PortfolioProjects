@@ -67,6 +67,11 @@ An analysis of 25 top-ranked Indian engineering colleges, 10 IT companies, and m
 
 ---
 
+## Dashboard Preview
+<img width="682" height="818" alt="Screenshot 2026-12-06 120849" src="https://github.com/user-attachments/assets/d4825b49-687c-4f4b-a545-3b85230885eb" />
+
+---
+
 ## Author
 
 **Nilesh Das** · [Connect on LinkedIn](https://www.linkedin.com/in/nilesh-das-2446b1222?utm_source=share_via&utm_content=profile&utm_medium=member_android)
